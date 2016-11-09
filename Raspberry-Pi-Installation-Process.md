@@ -1,4 +1,4 @@
-1. Flash [Raspbian Lite](https://www.raspberrypi.org/downloads/raspbian/) to SD. (`Jesse 2016-09-23` is in use)
+1. Flash [Raspbian Lite](https://www.raspberrypi.org/downloads/raspbian/) to SD. (`Jessie 2016-05-27` is in use and can be downloaded [here](http://director.downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2016-05-31/2016-05-27-raspbian-jessie-lite.zip))
 2. Change default password for user `pi`
 3. `# apt-get update`, then `# apt-get upgrade`
 4. Configure keyboard, locale, and timezone:
@@ -23,9 +23,8 @@
  3. Open Vim and `:VundleInstall`
 8. Setup silent boot:
  * Modify `/boot/cmdline.txt' as suggested in the top answer [here](http://raspberrypi.stackexchange.com/questions/36657/hide-complete-boot-message-from-rpi-booting)
- * (not working yet)
 9. Setup splash screen:
- * (not working yet)
+ * Follow directions [here](http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/custom-boot-up-screen).
 10. Create `magic.py` symlink:
  1. `$ cd /usr/local/sbin`
  2. `# ln -s /home/pi/ece477-project/rpi-display/magic.py magic`
