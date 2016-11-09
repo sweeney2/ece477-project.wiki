@@ -32,20 +32,60 @@
  2. `# ln -s /home/pi/ece477-project/rpi-display/magic.py magic`
 11. Setup display:
  * Disable X from creating media directories: `# vim /etc/xdg/user-dirs.conf`
- * Modify `/etc/default/nodm'
+ * Modify `/etc/default/nodm`
  * Create `~/.xsession` with executable permissions
 12. You're done!
 
 ## Arch Linux ARM
 
-1. Follow [these directions](https://archlinuxarm.org/platforms/armv6/raspberry-pi) to get Arch Linux ARM onto the SD card. Note the `sync` operation takes a few minutes. (click [here](http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-latest.tar.gz) to download)
-2. Change default passwords
- * Default user (`alarm`): default password is `alarm`
+1. Follow [these directions](https://archlinuxarm.org/platforms/armv6/raspberry-pi) to get Arch Linux ARM onto the SD card. Note: `sync` takes a few minutes. (click [here](http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-latest.tar.gz) to download)
+1. Change default passwords
+ * Default user (**alarm**): default password is `alarm`
  * Root user: default password is 'root'
-3. Full upgrade: `# pacman -Syyu`
-4. Install packages through `pacman`:
+1. Full upgrade: `# pacman -Syyu`
+1. Install packages with pacman:
+ * `sudo` (add `alarm` as a user through `visudo`)
  * `vim`
  * `git`
  * `python3`
+ * `python3-pip`
  * `xorg-server` (select `evdev` driver)
- * 
+ * `xf86-video-fbdev`
+ * `sdl2` + `sdl2_ttf`
+ * `fbida`
+ * `nodm` + `ratpoison`
+ * `xterm`
+1. Install **[pysdl2](http://pysdl2.readthedocs.io/en/rel_0_9_5/)**: `# pip install pysdl2`
+1. Configure ratpoison:
+ * Create `~/.ratpoisonrc` with contents:
+
+    ```
+    startup_message off
+    ```
+
+1. Configure nodm:
+ * Modify `/etc/nodm.conf` as shown in [this page](https://wiki.archlinux.org/index.php/Nodm)
+ * Create `~/.xinitrc` with contents:
+
+    ```sh
+    #!/bin/sh
+    
+    exec ratpoison
+    ```
+
+ * Enable nodm: `# systemctl enable nodm.service`
+1. Configure silent boot
+ * Add the following items to `/boot/cmdline.txt` (all on one line):
+
+    ```
+    console=tty3
+    loglevel=3
+    vt.global_cursor_default=0
+    logo.nologo
+    ```
+
+ * Add the following line to the end of `/boot/config.txt':
+
+    ```
+    disable_splash=1
+    ```
