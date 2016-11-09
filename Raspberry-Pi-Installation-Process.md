@@ -1,3 +1,5 @@
+## Raspbian Jessie Lite
+
 1. Flash [Raspbian Lite](https://www.raspberrypi.org/downloads/raspbian/) to SD. (`Jessie 2016-05-27` is in use and can be downloaded [here](http://director.downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2016-05-31/2016-05-27-raspbian-jessie-lite.zip))
 2. Change default password for user `pi`
 3. `# apt-get update`, then `# apt-get upgrade`
@@ -33,3 +35,17 @@
  * Modify `/etc/default/nodm'
  * Create `~/.xsession` with executable permissions
 12. You're done!
+
+## Arch Linux ARM
+
+1. Follow [these directions](https://archlinuxarm.org/platforms/armv6/raspberry-pi) to get Arch Linux ARM onto the SD card. Note the `sync` operation takes a few minutes. (click [here](http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-latest.tar.gz) to download)
+2. Change default passwords
+ * Default user (`alarm`): default password is `alarm`
+ * Root user: default password is 'root'
+3. Full upgrade: `# pacman -Syyu`
+4. Install packages through `pacman`:
+ * `vim`
+ * `git`
+ * `python3`
+ * `xorg-server` (select `evdev` driver)
+ * 
