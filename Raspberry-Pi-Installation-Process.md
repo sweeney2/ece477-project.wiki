@@ -55,6 +55,8 @@
  * `fbida`
  * `nodm` + `ratpoison`
  * `xterm`
+ * `base-devel`
+ * `mkinitcpio`
 1. Install **[pysdl2](http://pysdl2.readthedocs.io/en/rel_0_9_5/)**: `# pip install pysdl2`
 1. Configure ratpoison:
  * Create `~/.ratpoisonrc` with contents:
@@ -64,7 +66,7 @@
     ```
 
 1. Configure nodm:
- * Modify `/etc/nodm.conf` as shown in [this page](https://wiki.archlinux.org/index.php/Nodm)
+ * Modify `/etc/nodm.conf` as explained in [this page](https://wiki.archlinux.org/index.php/Nodm)
  * Create `~/.xinitrc` with contents:
 
     ```sh
@@ -89,3 +91,16 @@
     ```
     disable_splash=1
     ```
+
+1. Configure splash screen
+ * Install **[Plymouth](https://wiki.archlinux.org/index.php/plymouth)**:
+
+    ```
+    $ git clone https://aur.archlinux.org/plymouth.git
+    $ cd plymouth
+    $ makepkg -Acs
+    # pacman -U plymouth-0.9.2-12-armv6h.pkg.tar.xz
+    ```
+
+1. Configure mkinitcpio
+ * ...
