@@ -1,11 +1,12 @@
 These instructions describe the steps required to configure a Raspberry Pi Model B+ to automatically boot into the Magic Mirror application.
 
 ### Flash Arch Linux ARM to MicroSD
- * Follow [these directions](https://archlinuxarm.org/platforms/armv6/raspberry-pi) to get Arch Linux ARM onto the SD card. Note: `sync` takes a few minutes.
+ * Follow [these directions](https://archlinuxarm.org/platforms/armv6/raspberry-pi) to get Arch Linux ARM onto the SD card. `sync` may take several minutes.
+
 [Download Arch Linux ARM for RPi Model B+](http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-latest.tar.gz)
 
 ### Change default passwords
- * Default user (**alarm**): default password is `alarm`
+ * Default user (alarm): default password is `alarm`
  * Root user: default password is 'root'
 
 ### Install packages
@@ -26,7 +27,7 @@ Install the following packages with **[pacman](https://wiki.archlinux.org/index.
  * `xterm`
 
 Install the following packages with **pip**:
- * `# pip install pysdl2`
+ * `pysdl2`
 
 ### Configure ratpoison
  * Create `~/.ratpoisonrc` with contents:
@@ -37,7 +38,7 @@ Install the following packages with **pip**:
 
 
 ### Configure nodm
- * Modify `/etc/nodm.conf` as explained in [this page](https://wiki.archlinux.org/index.php/Nodm)
+ * Modify `/etc/nodm.conf` as explained [here](https://wiki.archlinux.org/index.php/Nodm)
  * Create `~/.xinitrc` with contents:
 
     ```sh
@@ -67,7 +68,7 @@ Install the following packages with **pip**:
 
 
 ### Clone project code
- * `git clone https://github.com/sweeney2/ece477-project.git`
+ * `$ git clone https://github.com/sweeney2/ece477-project.git`
  * Modify `~/.xinitrc` so that it matches:
 
     ```sh
