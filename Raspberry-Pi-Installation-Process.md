@@ -1,5 +1,3 @@
-## Arch Linux ARM
-
 These instructions describe the steps required to configure a Raspberry Pi Model B+ to automatically boot into the Magic Mirror application.
 
 ### Flash Arch Linux ARM to MicroSD
