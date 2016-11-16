@@ -15,7 +15,7 @@ First, perform a full system upgrade:
  * `# pacman -Syyu`
 
 Install the following packages with **[pacman](https://wiki.archlinux.org/index.php/pacman)**:
- * `sudo` (add `alarm` as a user through `visudo`)
+ * `sudo` (add `alarm` as a user through `visudo` with `NOPASSWD` tag)
  * `vim`
  * `git`
  * `python3`
@@ -25,6 +25,7 @@ Install the following packages with **[pacman](https://wiki.archlinux.org/index.
  * `sdl2` + `sdl2_ttf`
  * `nodm` + `ratpoison`
  * `xterm`
+ * `rsync`
 
 Install the following packages with **pip**:
  * `pysdl2`
@@ -87,3 +88,19 @@ Install the following packages with **pip**:
     display_rotate=1
     ```
 
+### Enable camera:
+ * Add/modify the following lines in `/boot/config.txt`:
+
+    ```
+    gpu_mem=128
+    start_file=start_x.elf
+    fixup_file=fixup_x.dat
+    ```
+
+ * Add the following line to `/etc/profile`:
+
+    ```bash
+    PATH="$PATH:/opt/vc/bin"
+    ````
+
+ * Now you can run `raspistill -o <filename>` to capture an image
