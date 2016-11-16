@@ -103,4 +103,4 @@ Install the following packages with **pip**:
     PATH="$PATH:/opt/vc/bin"
     ````
 
- * Now you can run `raspistill -o <filename>` to capture an image
+ * Now you can run `$ raspistill -o <filename>` to capture an image
