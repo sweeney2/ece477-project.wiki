@@ -81,14 +81,14 @@ Install the following packages with **pip**:
     ```
 
 
-### Set screen rotation:
+### Set screen rotation
  * Add the following line to the end of `/boot/config.txt`:
 
     ```
     display_rotate=1
     ```
 
-### Enable camera:
+### Enable camera
  * Add/modify the following lines in `/boot/config.txt`:
 
     ```
