@@ -1,5 +1,17 @@
 These instructions describe the steps required to configure a Raspberry Pi Model B+ to automatically boot into the Magic Mirror application.
 
+### Contents
+ * [Flash Arch Linux ARM to MicroSD](#flash-arch-linux-arm-to-microsd)
+ * [Change default passwords](#change-default-passwords)
+ * [Install packages](#install-packages)
+ * [Configure ratpoison](#configure-ratpoison)
+ * [Configure nodm](#configure-nodm)
+ * [Enable silent boot](#enable-silent-boot)
+ * [Clone project code](#clone-project-code)
+ * [Set screen rotation](#set-screen-rotation)
+ * [Enable camera](#enable-camera)
+
+
 ### Flash Arch Linux ARM to MicroSD
  * Follow [these directions](https://archlinuxarm.org/platforms/armv6/raspberry-pi) to get Arch Linux ARM onto the SD card. `sync` may take several minutes.
 
