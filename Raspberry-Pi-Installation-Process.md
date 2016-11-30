@@ -121,3 +121,5 @@ Install the following packages with **pip**:
 
 ### Enable I2C
  * Follow [these instructions](https://wiki.archlinux.org/index.php/Raspberry_Pi#I2C).
+ * Then follow [these instructions](https://archlinuxarm.org/forum/viewtopic.php?f=31&t=8330#p44652).
+ * To test, run `# i2cdetect -y 1`
