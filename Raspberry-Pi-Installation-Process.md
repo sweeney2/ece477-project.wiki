@@ -39,6 +39,7 @@ Install the following packages with **[pacman](https://wiki.archlinux.org/index.
  * `nodm` + `ratpoison`
  * `xterm`
  * `rsync`
+ * `i2c-tools`
 
 Install the following packages with **pip**:
  * `pysdl2`
