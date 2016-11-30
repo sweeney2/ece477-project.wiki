@@ -10,6 +10,7 @@ These instructions describe the steps required to configure a Raspberry Pi Model
  * [Clone project code](#clone-project-code)
  * [Set screen rotation](#set-screen-rotation)
  * [Enable camera](#enable-camera)
+ * [Enable I2C](#enable-i2c)
 
 
 ### Flash Arch Linux ARM to MicroSD
@@ -116,3 +117,6 @@ Install the following packages with **pip**:
     ````
 
  * Now you can run `$ raspistill -o <filename>` to capture an image
+
+### Enable I2C
+ * Follow [these instructions](https://wiki.archlinux.org/index.php/Raspberry_Pi#I2C).
