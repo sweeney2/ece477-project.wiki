@@ -109,6 +109,7 @@ Install the following packages with **pip**:
     gpu_mem=128
     start_file=start_x.elf
     fixup_file=fixup_x.dat
+    disable_camera_led=1
     ```
 
  * Add the following line to `/etc/profile`:
